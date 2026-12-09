@@ -1,0 +1,20 @@
+# Deep Learning (Linux GPU with bundled CUDA/cuDNN)
+tensorflow[and-cuda]>=2.16.0
+
+# Image Loading, Preprocessing & Augmentation
+numpy>=1.26.0
+pillow>=10.0.0
+opencv-python-headless>=4.9.0
+scikit-image>=0.22.0
+albumentations>=1.4.0
+
+# Anomaly Scoring, Metrics (AUROC / F1 / Thresholds) & Data
+scikit-learn>=1.4.0
+scipy>=1.12.0
+pandas>=2.2.0
+
+# Visualization (Heatmaps & Anomaly Masks) & Utilities
+matplotlib>=3.8.0
+seaborn>=0.13.0
+tqdm>=4.66.0
+pyyaml>=6.0.0

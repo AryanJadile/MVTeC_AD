@@ -1,0 +1,50 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Build Files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# MVTec AD Dataset & Archives (Too large for GitHub)
+data/
+datasets/
+mvtec_anomaly_detection/
+*.tar.xz
+*.tar.gz
+*.zip
+
+# Trained Models & Checkpoints (TensorFlow / Keras)
+*.keras
+*.h5
+*.weights.h5
+*.pb
+*.ckpt*
+saved_models/
+checkpoints/
+
+# Logs, TensorBoard & Generated Outputs
+logs/
+tensorboard/
+outputs/
+results/
+heatmaps/
+*.log
+
+# Environment Variables & Secrets
+.env
+
+# IDE & OS Files (Windows / Linux / macOS)
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

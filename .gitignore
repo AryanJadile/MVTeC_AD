@@ -3,6 +3,7 @@
 venv/
 env/
 ENV/
+mvtec/
 
 # Python Cache & Build Files
 __pycache__/
@@ -22,12 +23,16 @@ mvtec_anomaly_detection/
 *.tar.gz
 *.zip
 
-# Trained Models & Checkpoints (TensorFlow / Keras)
+# Trained Models, Checkpoints & Saved Features
 *.keras
 *.h5
 *.weights.h5
 *.pb
 *.ckpt*
+*.pkl
+*.joblib
+*.npy
+*.npz
 saved_models/
 checkpoints/
 
@@ -38,6 +43,7 @@ outputs/
 results/
 heatmaps/
 *.log
+nohup.out
 
 # Environment Variables & Secrets
 .env
